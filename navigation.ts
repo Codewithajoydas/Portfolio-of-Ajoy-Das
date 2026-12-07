@@ -12,6 +12,7 @@ import {
   Code2,
   Download,
   User2Icon,
+  Terminal,
 } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
 export const p_links = [
@@ -29,7 +30,7 @@ export const s_links = [
   // { name: "Developer Tools", href: "/tools", icon: Wrench },
   { name: "Open Source", href: "/open-source", icon: FaGithub },
   { name: "Tech Stack", href: "/stack", icon: Code2 },
-  // { name: "Playground", href: "/playground", icon: Terminal },
+  { name: "Playground", href: "/playground", icon: Terminal },
   // { name: "Changelog", href: "/changelog", icon: History },
   // { name: "Now", href: "/now", icon: Clock },
   // { name: "Guestbook", href: "/guestbook", icon: MessageSquare },

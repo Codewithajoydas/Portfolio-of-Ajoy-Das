@@ -73,6 +73,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "monthly",
       priority: 0.6,
     },
+    {
+      url: absoluteUrl("/playground"),
+      lastModified: generatedAt,
+      changeFrequency: "monthly",
+      priority: 0.6,
+    },
   ];
   const labProjects = [
     "01-palindrome-checker",

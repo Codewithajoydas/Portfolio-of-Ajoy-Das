@@ -11,7 +11,6 @@ export default function PageTransition({
   return (
     <>
       <ReactLenis root />
-
       <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
