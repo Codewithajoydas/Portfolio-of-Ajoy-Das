@@ -76,7 +76,7 @@ export default function OpenGraphImage() {
             fontSize: 22,
           }}
         >
-          <span>codewithajoydas.live</span>
+          <span>codewithajoydas.in</span>
           <span>Assam, India</span>
         </div>
       </div>
