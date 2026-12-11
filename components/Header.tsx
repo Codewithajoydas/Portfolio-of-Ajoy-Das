@@ -25,7 +25,7 @@ const pacifico = Pacifico({
 
 export const VersionComponent = () => {
   return (
-    <sub className="text-muted-foreground font-light">v{pkg.version ?? ""}</sub>
+    <sub className="text-muted-foreground font-light text-xs">v{pkg.version ?? ""}</sub>
   );
 };
 
