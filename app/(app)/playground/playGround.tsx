@@ -1,4 +1,3 @@
-
 "use client";
 
 import Footer from "@/components/Footer";
@@ -117,7 +116,7 @@ function PlayGround() {
         {/* Playground toolbar */}
         <div className="h-12 shrink-0 flex items-center justify-between px-4 border-b border-accent">
           <div className="flex items-center gap-2">
-            <span className="text-sm font-semibold">Playground</span>
+            <h1 className="text-sm font-semibold">Playground</h1>
 
             <span className="text-xs text-muted-foreground border rounded px-1.5 py-0.5">
               HTML / CSS / JS
@@ -236,7 +235,13 @@ function PlayGround() {
                       theme="vs-dark"
                       value={js}
                       onChange={(value) => setJs(value ?? "")}
-                      options={editorConfig}
+                      options={{
+                        autoClosingBrackets: "always",
+                        dragAndDrop:true,
+                        "semanticHighlighting.enabled":"configuredByTheme",
+                        smoothScrolling:true,
+                        ...editorConfig,
+                      }}
                     />
                   </TabsContent>
                 </Tabs>

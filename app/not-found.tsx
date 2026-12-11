@@ -9,7 +9,6 @@ export default function Notfound() {
   const route = useRouter();
   return (
     <div className="w-full h-screen flex justify-center items-center flex-col dark:bg-zinc-950 bg-white dark:text-white text-black">
-      
       <Image
         src="/not-found.gif"
         loading="eager"

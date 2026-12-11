@@ -1,20 +1,18 @@
-import type { Metadata } from "next";
-import Link from "next/link";
-import { notFound } from "next/navigation";
-import {
-  ArrowLeft,
-  ArrowUpRight,
-  ExternalLink,
-} from "lucide-react";
-import { FaGithub } from "react-icons/fa";
 import Footer from "@/components/Footer";
 import { connectDB } from "@/lib/connectDb";
-import ProjectModel from "@/models/project.model";
 import {
   absoluteUrl,
   createSeoMetadata,
   safeJsonLd,
 } from "@/lib/seo";
+import ProjectModel from "@/models/project.model";
+import {
+  ArrowUpRight,
+  ExternalLink
+} from "lucide-react";
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { FaGithub } from "react-icons/fa";
 type PageProps = {
   params: Promise<{
     slug: string;

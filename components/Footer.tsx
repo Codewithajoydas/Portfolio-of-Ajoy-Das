@@ -99,7 +99,7 @@ export default function Footer() {
               Codewithajoydas
             </Link>
 
-            <p className="mt-5 max-w-sm text-sm leading-7 text-gray-600 dark:text-zinc-400">
+            <p className="mt-5 max-w-sm text-sm leading-7 text-gray-600 dark:text-zinc-400" data-nosnippet>
               Software developer focused on building meaningful applications,
               developer tools, and practical digital experiences through
               continuous learning and experimentation.
@@ -161,11 +161,11 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-gray-400 dark:text-zinc-500">
+            <h3 data-nosnippet className="text-xs font-semibold uppercase tracking-[0.2em] text-gray-400 dark:text-zinc-500">
               Get in touch
             </h3>
 
-            <p className="mt-6 text-sm leading-7 text-gray-600 dark:text-zinc-400">
+            <p data-nosnippet className="mt-6 text-sm leading-7 text-gray-600 dark:text-zinc-400">
               Have an idea, a project, or an opportunity to discuss? Feel free
               to reach out.
             </p>
