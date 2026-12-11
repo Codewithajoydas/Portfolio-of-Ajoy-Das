@@ -1,3 +1,10 @@
+# [1.3.0](https://github.com/Codewithajoydas/Portfolio-of-Ajoy-Das/compare/v1.2.1...v1.3.0) (2026-12-11)
+
+
+### Features
+
+* update VersionComponent to include margin and integrate into Header ([083f38f](https://github.com/Codewithajoydas/Portfolio-of-Ajoy-Das/commit/083f38f82caa65fcdc5e1f7512e29d4863f1ca64))
+
 ## [1.2.1](https://github.com/Codewithajoydas/Portfolio-of-Ajoy-Das/compare/v1.2.0...v1.2.1) (2026-12-11)
 
 
