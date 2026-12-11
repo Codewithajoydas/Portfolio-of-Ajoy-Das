@@ -1,3 +1,10 @@
+# [1.4.0](https://github.com/Codewithajoydas/Portfolio-of-Ajoy-Das/compare/v1.3.0...v1.4.0) (2026-12-11)
+
+
+### Features
+
+* update Changelog page layout and integrate ReactMarkdown for better rendering ([8e80473](https://github.com/Codewithajoydas/Portfolio-of-Ajoy-Das/commit/8e80473ad9ccec823968cfc198b27266dfd09ee0))
+
 # [1.3.0](https://github.com/Codewithajoydas/Portfolio-of-Ajoy-Das/compare/v1.2.1...v1.3.0) (2026-12-11)
 
 
