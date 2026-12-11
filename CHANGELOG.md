@@ -1,3 +1,10 @@
+# [1.5.0](https://github.com/Codewithajoydas/Portfolio-of-Ajoy-Das/compare/v1.4.0...v1.5.0) (2026-12-11)
+
+
+### Features
+
+* refactor Changelog page to improve heading extraction and rendering ([f97b4b2](https://github.com/Codewithajoydas/Portfolio-of-Ajoy-Das/commit/f97b4b2181c34c2e9251a3d3a975a270b81e752b))
+
 # [1.4.0](https://github.com/Codewithajoydas/Portfolio-of-Ajoy-Das/compare/v1.3.0...v1.4.0) (2026-12-11)
 
 
