@@ -23,6 +23,12 @@ const pacifico = Pacifico({
   weight: "400",
 });
 
+export const VersionComponent = () => {
+  return (
+    <sub className="text-muted-foreground font-light">v{pkg.version ?? ""}</sub>
+  );
+};
+
 export default function HeaderComponent() {
   const { toggleSidebar } = useContext(SidebarContext);
   const router = useRouter();

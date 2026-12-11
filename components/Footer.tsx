@@ -1,4 +1,5 @@
 "use client";
+import { VersionComponent } from "@/components/Header";
 import {
   Tooltip,
   TooltipContent,
@@ -94,9 +95,10 @@ export default function Footer() {
             <Link
               href="/"
               aria-label="Codewithajoydas homepage"
-              className={`${pacifico.className} inline-block text-2xl text-blue-800 transition-colors hover:text-blue-600 dark:text-blue-400 dark:hover:text-blue-300`}
+              className={`${pacifico.className} inline-block text-2xl text-blue-800 transition-colors hover:text-blue-600 dark:text-blue-400 dark:hover:text-blue-300 flex gap-1`}
             >
               Codewithajoydas
+              <VersionComponent/>
             </Link>
 
             <p className="mt-5 max-w-sm text-sm leading-7 text-gray-600 dark:text-zinc-400" data-nosnippet>

@@ -8,6 +8,7 @@ import { MoreHorizontal, X, ChevronDown, Command } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { p_links, s_links } from "@/navigation";
 import { Pacifico } from "next/font/google";
+import { VersionComponent } from "@/components/Header";
 const pacifico = Pacifico({
   variable: "--font-pacifico",
   subsets: ["latin"],
@@ -156,7 +157,7 @@ export default function SidebarComponent() {
                 className={`truncate text-[15px] font-bold tracking-tight text-zinc-900 dark:text-white ${pacifico.className}`}
               >
                 Codewithajoydas
-                <span className="text-blue-600 dark:text-blue-400">.</span>
+                <VersionComponent/>
               </p>
             </div>
           </Link>
