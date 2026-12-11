@@ -1,3 +1,10 @@
+# [1.2.0](https://github.com/Codewithajoydas/Portfolio-of-Ajoy-Das/compare/v1.1.0...v1.2.0) (2026-12-11)
+
+
+### Features
+
+* add VersionComponent to display version in Footer and Sidebar ([3af8b83](https://github.com/Codewithajoydas/Portfolio-of-Ajoy-Das/commit/3af8b83473008d147821b5066d75a4c50964703e))
+
 # [1.1.0](https://github.com/Codewithajoydas/Portfolio-of-Ajoy-Das/compare/v1.0.1...v1.1.0) (2026-12-11)
 
 
