@@ -25,7 +25,7 @@ const pacifico = Pacifico({
 
 export const VersionComponent = () => {
   return (
-    <sub className="text-muted-foreground font-light text-xs">v{pkg.version ?? ""}</sub>
+    <sub className="text-muted-foreground font-light text-xs ml-1">v{pkg.version ?? ""}</sub>
   );
 };
 
@@ -96,15 +96,13 @@ export default function HeaderComponent() {
             <span
               className={clsx(
                 pacifico.className,
-                "text-xl font-bold tracking-tight transition-colors duration-200",
+                "text-xl font-bold  transition-colors duration-200",
                 "text-gray-900 dark:text-white",
                 "group-hover:text-blue-600 dark:group-hover:text-blue-400",
               )}
             >
-              Codewithajoydas{" "}
-              <sub className="text-muted-foreground font-light">
-                v{pkg.version ?? ""}
-              </sub>
+              Codewithajoydas
+              <VersionComponent/>
             </span>
           </Link>
           {/* Desktop Navigation */}
