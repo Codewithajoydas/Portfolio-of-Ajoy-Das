@@ -1,3 +1,10 @@
+## [1.2.1](https://github.com/Codewithajoydas/Portfolio-of-Ajoy-Das/compare/v1.2.0...v1.2.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* adjust font size for version display in VersionComponent ([9436573](https://github.com/Codewithajoydas/Portfolio-of-Ajoy-Das/commit/943657377d6a8396b3244c339cbcea13ad6bc654))
+
 # [1.2.0](https://github.com/Codewithajoydas/Portfolio-of-Ajoy-Das/compare/v1.1.0...v1.2.0) (2026-12-11)
 
 
