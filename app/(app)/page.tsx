@@ -169,8 +169,8 @@ export default async function Home() {
                   becoming a better developer.
                 </p>
                 <div className="mt-7 flex flex-wrap justify-center gap-3 sm:gap-4 lg:justify-start">
-                  <a
-                    href="#projects"
+                  <Link
+                    href="/projects"
                     className="group inline-flex items-center gap-2 bg-blue-800 px-6 py-3 text-sm font-semibold text-white transition-all duration-300 hover:scale-[1.01] hover:bg-blue-700 hover:shadow-lg"
                   >
                     Explore my work
@@ -178,7 +178,7 @@ export default async function Home() {
                       size={18}
                       className="transition-transform duration-300 group-hover:rotate-45"
                     />
-                  </a>
+                  </Link>
                   <Link
                     href="/about"
                     className="inline-flex items-center bg-gray-100 px-6 py-3 text-sm font-semibold text-gray-900 transition-colors duration-300 hover:bg-gray-200 dark:bg-zinc-800 dark:text-zinc-100 dark:hover:bg-zinc-700"
