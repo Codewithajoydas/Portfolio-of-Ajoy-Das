@@ -310,7 +310,7 @@ export const metadata = createSeoMetadata({
   path: "/about",
 });
 
-const siteUrl = "https://www.codewithajoydas.in";
+const siteUrl = "https://codewithajoydas.in";
 const profileUrl = `${siteUrl}/about`;
 
 const personSchema = {

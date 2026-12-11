@@ -192,7 +192,7 @@ export default async function ArticlesPage() {
               {
                 "@type": "Person",
                 name: "Ajoy Das",
-                url: "https://www.codewithajoydas.in/about",
+                url: "https://codewithajoydas.in/about",
               },
             ],
           };

@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     follow: true,
   },
   alternates:{
-    canonical:"https://www.codewithajoydas.in/playground",
+    canonical:"https://codewithajoydas.in/playground",
   }
 };
 export default function page() {

@@ -1,5 +1,5 @@
 import type { WebSite, WithContext } from "schema-dts";
-const BASE_URL = "https://www.codewithajoydas.in";
+const BASE_URL = "https://codewithajoydas.in";
 export const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",

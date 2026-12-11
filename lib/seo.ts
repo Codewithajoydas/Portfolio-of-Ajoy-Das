@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ||
-  "https://www.codewithajoydas.in";
+  "https://codewithajoydas.in";
 export const SITE_NAME = "Codewithajoydas";
 export function absoluteUrl(path: string): string {
   if (path.startsWith("http://") || path.startsWith("https://")) {

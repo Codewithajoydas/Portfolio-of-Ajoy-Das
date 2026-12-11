@@ -103,26 +103,26 @@ export default async function Home() {
           "@type": "WebSite",
           name: "Codewithajoydas",
           alternateName: ["Ajoy Das Portfolio", "CWAD Portfolio"],
-          url: "https://www.codewithajoydas.in/",
+          url: "https://codewithajoydas.in/",
         })}
       </script>
       <script type="application/ld+json">
        {JSON.stringify({
             "@context": "https://schema.org",
             "@type": "Organization",
-            "@id": `https://www.codewithajoydas.in/#organization`,
+            "@id": `https://codewithajoydas.in/#organization`,
             name: "Codewithajoydas",
             alternateName: "Ajoy Das",
-            url: "https://www.codewithajoydas.in",
+            url: "https://codewithajoydas.in",
             description:
               "Codewithajoydas is the personal developer brand of Ajoy Das, focused on software development, web applications, developer tools, programming resources, and technical experiments.",
-            logo: `https://www.codewithajoydas.in/icons/icon-512-maskable.png`,
+            logo: `https://codewithajoydas.in/icons/icon-512-maskable.png`,
             email: "ajoydas@codewithajoydas.in",
             telephone: "+91-6900611920",
             founder: {
               "@type": "Person",
               name: "Ajoy Das",
-              url: "https://www.codewithajoydas.in",
+              url: "https://codewithajoydas.in",
             },
             sameAs: [
               "https://github.com/Codewithajoydas",

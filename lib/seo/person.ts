@@ -1,5 +1,5 @@
 import type { Person, WithContext } from "schema-dts";
-const BASE_URL = "https://www.codewithajoydas.in";
+const BASE_URL = "https://codewithajoydas.in";
 
 export const personSchema = {
   "@context": "https://schema.org",
