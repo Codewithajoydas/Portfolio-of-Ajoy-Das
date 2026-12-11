@@ -62,6 +62,7 @@
 /* Global styles */
 body {
   user-select: none;
+  scroll-behavior: smooth;
 }
 
 a, img {

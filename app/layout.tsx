@@ -102,7 +102,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         openSans.variable,
       )}
     >
-      <body className="min-h-full flex flex-col">
+      <body className="min-h-full flex flex-col scroll-smooth">
         <SidebarProvider>{children}</SidebarProvider>
       </body>
     </html>
