@@ -11,7 +11,7 @@ export const projectSchema = z.object({
     .min(2, "Slug is required")
     .regex(
       /^[a-z0-9]+(?:-[a-z0-9]+)*$/,
-      "Slug can only contain lowercase letters, numbers and hyphens"
+      "Slug can only contain lowercase letters, numbers and hyphens",
     ),
 
   type: z.enum([
@@ -25,31 +25,19 @@ export const projectSchema = z.object({
     "open-source",
   ]),
 
-  role: z
-    .string()
-    .max(100, "Role must not exceed 100 characters")
-    .optional(),
+  role: z.string().max(100, "Role must not exceed 100 characters").optional(),
 
   shortDescription: z
     .string()
     .min(10, "Short description must be at least 10 characters")
     .max(200, "Short description must not exceed 200 characters"),
 
-  description: z
-    .string()
-    .max(10000, "Description is too long")
-    .optional(),
+  description: z.string().max(10000, "Description is too long").optional(),
 
   // Links
-  githubUrl: z
-    .url("Invalid GitHub URL")
-    .optional()
-    .or(z.literal("")),
+  githubUrl: z.url("Invalid GitHub URL").optional().or(z.literal("")),
 
-  liveUrl: z
-    .url("Invalid live URL")
-    .optional()
-    .or(z.literal("")),
+  liveUrl: z.url("Invalid live URL").optional().or(z.literal("")),
 
   documentationUrl: z
     .url("Invalid documentation URL")
@@ -57,26 +45,15 @@ export const projectSchema = z.object({
     .or(z.literal("")),
 
   // Media
-  thumbnail: z
-    .url("Invalid thumbnail URL")
-    .optional()
-    .or(z.literal("")),
+  thumbnail: z.url("Invalid thumbnail URL").optional().or(z.literal("")),
 
-  banner: z
-    .url("Invalid banner URL")
-    .optional()
-    .or(z.literal("")),
+  banner: z.url("Invalid banner URL").optional().or(z.literal("")),
 
-  screenshots: z
-    .array(z.url("Invalid screenshot URL"))
-    .optional()
-    .default([]),
+  screenshots: z.array(z.url("Invalid screenshot URL")).optional().default([]),
 
   // Technology
   techStack: z
-    .array(
-      z.string().min(1, "Technology name cannot be empty")
-    )
+    .array(z.string().min(1, "Technology name cannot be empty"))
     .default([]),
 
   category: z.enum([
@@ -109,11 +86,7 @@ export const projectSchema = z.object({
   published: z.boolean().default(true),
 
   // Project information
-  features: z
-    .array(
-      z.string().min(1, "Feature cannot be empty")
-    )
-    .default([]),
+  features: z.array(z.string().min(1, "Feature cannot be empty")).default([]),
 
   challenges: z
     .string()
@@ -135,6 +108,7 @@ export const projectSchema = z.object({
     .string()
     .max(160, "SEO description must not exceed 160 characters")
     .optional(),
+  youtubeVideoLink: z.url("Invalid live URL").optional().or(z.literal("")),
 });
 
 export type ProjectInput = z.infer<typeof projectSchema>;

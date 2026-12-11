@@ -1,13 +1,11 @@
 "use client";
 import { SidebarContext } from "@/store/components/Sidebar";
 import { Pacifico } from "next/font/google";
+import pkg from "@/package.json";
 import Link from "next/link";
 import { useContext, useEffect, useState } from "react";
 import { usePathname, useRouter } from "next/navigation";
-import {
-  MoreHorizontal,
-  Menu,
-} from "lucide-react";
+import { MoreHorizontal, Menu } from "lucide-react";
 import Image from "next/image";
 import { clsx } from "cn";
 import { Button } from "@/components/ui/button";
@@ -97,8 +95,10 @@ export default function HeaderComponent() {
                 "group-hover:text-blue-600 dark:group-hover:text-blue-400",
               )}
             >
-              Codewithajoydas
-              <span className="text-blue-600 dark:text-blue-400">.</span>
+              Codewithajoydas{" "}
+              <sub className="text-muted-foreground font-light">
+                v{pkg.version ?? ""}
+              </sub>
             </span>
           </Link>
           {/* Desktop Navigation */}

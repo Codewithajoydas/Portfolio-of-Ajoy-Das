@@ -1,15 +1,8 @@
 import Footer from "@/components/Footer";
 import { connectDB } from "@/lib/connectDb";
-import {
-  absoluteUrl,
-  createSeoMetadata,
-  safeJsonLd,
-} from "@/lib/seo";
+import { absoluteUrl, createSeoMetadata, safeJsonLd } from "@/lib/seo";
 import ProjectModel from "@/models/project.model";
-import {
-  ArrowUpRight,
-  ExternalLink
-} from "lucide-react";
+import { ArrowUpRight, ExternalLink } from "lucide-react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { FaGithub } from "react-icons/fa";
@@ -52,10 +45,7 @@ export async function generateStaticParams() {
         slug: project.slug,
       }));
   } catch (error) {
-    console.error(
-      "Failed to generate project static params:",
-      error,
-    );
+    console.error("Failed to generate project static params:", error);
     return [];
   }
 }
@@ -86,35 +76,29 @@ export async function generateMetadata({
       };
     }
     const projectName =
-      typeof project.name === "string" &&
-      project.name.trim()
+      typeof project.name === "string" && project.name.trim()
         ? project.name
         : "Project";
     const projectSlug =
-      typeof project.slug === "string" &&
-      project.slug.trim()
+      typeof project.slug === "string" && project.slug.trim()
         ? project.slug
         : slug;
     const title =
-      typeof project.seoTitle === "string" &&
-      project.seoTitle.trim()
+      typeof project.seoTitle === "string" && project.seoTitle.trim()
         ? project.seoTitle
         : `${projectName} — Project`;
     const description =
       typeof project.seoDescription === "string" &&
       project.seoDescription.trim()
         ? project.seoDescription
-        : typeof project.shortDescription ===
-              "string" &&
+        : typeof project.shortDescription === "string" &&
             project.shortDescription.trim()
           ? project.shortDescription
           : `Learn more about ${projectName}.`;
     const image =
-      typeof project.banner === "string" &&
-      project.banner.trim()
+      typeof project.banner === "string" && project.banner.trim()
         ? project.banner
-        : typeof project.thumbnail === "string" &&
-            project.thumbnail.trim()
+        : typeof project.thumbnail === "string" && project.thumbnail.trim()
           ? project.thumbnail
           : undefined;
     return createSeoMetadata({
@@ -124,10 +108,7 @@ export async function generateMetadata({
       image,
     });
   } catch (error) {
-    console.error(
-      `Failed to generate metadata for project "${slug}":`,
-      error,
-    );
+    console.error(`Failed to generate metadata for project "${slug}":`, error);
     return {
       title: "Project",
       robots: {
@@ -137,9 +118,7 @@ export async function generateMetadata({
     };
   }
 }
-export default async function ProjectDetailsPage({
-  params,
-}: PageProps) {
+export default async function ProjectDetailsPage({ params }: PageProps) {
   const { slug } = await params;
   let project;
   try {
@@ -157,10 +136,7 @@ export default async function ProjectDetailsPage({
       .lean()
       .exec();
   } catch (error) {
-    console.error(
-      `Failed to load project "${slug}":`,
-      error,
-    );
+    console.error(`Failed to load project "${slug}":`, error);
     notFound();
   }
   if (!project) {
@@ -173,26 +149,21 @@ export default async function ProjectDetailsPage({
    * when the database contains null or malformed values.
    */
   const projectName =
-    typeof project.name === "string" &&
-    project.name.trim()
+    typeof project.name === "string" && project.name.trim()
       ? project.name
       : "Untitled Project";
   const projectSlug =
-    typeof project.slug === "string" &&
-    project.slug.trim()
+    typeof project.slug === "string" && project.slug.trim()
       ? project.slug
       : slug;
   const category =
-    typeof project.category === "string" &&
-    project.category.trim()
+    typeof project.category === "string" && project.category.trim()
       ? project.category
       : "Project";
   const description =
-    typeof project.description === "string" &&
-    project.description.trim()
+    typeof project.description === "string" && project.description.trim()
       ? project.description
-      : typeof project.shortDescription ===
-            "string" &&
+      : typeof project.shortDescription === "string" &&
           project.shortDescription.trim()
         ? project.shortDescription
         : "No description available.";
@@ -201,69 +172,50 @@ export default async function ProjectDetailsPage({
       ? project.shortDescription
       : "";
   const seoDescription =
-    typeof project.seoDescription === "string"
-      ? project.seoDescription
-      : "";
-  const seoTitle =
-    typeof project.seoTitle === "string"
-      ? project.seoTitle
-      : "";
+    typeof project.seoDescription === "string" ? project.seoDescription : "";
+  const seoTitle = typeof project.seoTitle === "string" ? project.seoTitle : "";
   const githubUrl =
-    typeof project.githubUrl === "string" &&
-    project.githubUrl.trim()
+    typeof project.githubUrl === "string" && project.githubUrl.trim()
       ? project.githubUrl
       : null;
   const liveUrl =
-    typeof project.liveUrl === "string" &&
-    project.liveUrl.trim()
+    typeof project.liveUrl === "string" && project.liveUrl.trim()
       ? project.liveUrl
       : null;
   const image =
-    typeof project.banner === "string" &&
-    project.banner.trim()
+    typeof project.banner === "string" && project.banner.trim()
       ? project.banner
-      : typeof project.thumbnail === "string" &&
-          project.thumbnail.trim()
+      : typeof project.thumbnail === "string" && project.thumbnail.trim()
         ? project.thumbnail
         : null;
+  const youtubeVideoLink = project.youtubeVideoLink;
   const techStack = Array.isArray(project.techStack)
     ? project.techStack.filter(
         (technology: unknown): technology is string =>
-          typeof technology === "string" &&
-          technology.trim().length > 0,
+          typeof technology === "string" && technology.trim().length > 0,
       )
     : [];
-  const features = Array.isArray(
-    project.features,
-  )
+  const features = Array.isArray(project.features)
     ? project.features.filter(
         (feature: unknown): feature is string =>
-          typeof feature === "string" &&
-          feature.trim().length > 0,
+          typeof feature === "string" && feature.trim().length > 0,
       )
     : [];
-  const screenshots = Array.isArray(
-    project.screenshots,
-  )
+  const screenshots = Array.isArray(project.screenshots)
     ? project.screenshots.filter(
         (screenshot: unknown): screenshot is string =>
-          typeof screenshot === "string" &&
-          screenshot.trim().length > 0,
+          typeof screenshot === "string" && screenshot.trim().length > 0,
       )
     : [];
   const challenges =
-    typeof project.challenges === "string" &&
-    project.challenges.trim()
+    typeof project.challenges === "string" && project.challenges.trim()
       ? project.challenges
       : null;
   const learnings =
-    typeof project.learnings === "string" &&
-    project.learnings.trim()
+    typeof project.learnings === "string" && project.learnings.trim()
       ? project.learnings
       : null;
-  const projectUrl = absoluteUrl(
-    `/projects/${projectSlug}`,
-  );
+  const projectUrl = absoluteUrl(`/projects/${projectSlug}`);
   /**
    * Safe structured data.
    */
@@ -283,14 +235,12 @@ export default async function ProjectDetailsPage({
         },
         ...(project.createdAt
           ? {
-              dateCreated:
-                project.createdAt,
+              dateCreated: project.createdAt,
             }
           : {}),
         ...(project.updatedAt
           ? {
-              dateModified:
-                project.updatedAt,
+              dateModified: project.updatedAt,
             }
           : {}),
         ...(image
@@ -300,8 +250,7 @@ export default async function ProjectDetailsPage({
           : {}),
         ...(techStack.length > 0
           ? {
-              keywords:
-                techStack.join(", "),
+              keywords: techStack.join(", "),
             }
           : {}),
         ...(category
@@ -314,8 +263,7 @@ export default async function ProjectDetailsPage({
           : {}),
         ...(githubUrl
           ? {
-              codeRepository:
-                githubUrl,
+              codeRepository: githubUrl,
             }
           : {}),
         ...(liveUrl
@@ -354,9 +302,7 @@ export default async function ProjectDetailsPage({
       {/* Structured Data */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={safeJsonLd(
-          structuredData,
-        )}
+        dangerouslySetInnerHTML={safeJsonLd(structuredData)}
       />
       {/* Header */}
       {/* Hero */}
@@ -419,7 +365,7 @@ export default async function ProjectDetailsPage({
               )}
             </div>
             {/* Project Image */}
-            <div className="overflow-hidden border border-gray-200 bg-gray-100 dark:border-zinc-800 dark:bg-zinc-900">
+            <div className="overflow-hidden border border-gray-200 bg-gray-100 dark:border-zinc-800 dark:bg-zinc-900 float-end">
               {image ? (
                 <img
                   src={image}
@@ -435,6 +381,7 @@ export default async function ProjectDetailsPage({
           </div>
         </div>
       </section>
+
       {/* Content */}
       <section className="px-6 py-20 sm:px-10 lg:px-16">
         <div className="mx-auto max-w-6xl">
@@ -444,29 +391,31 @@ export default async function ProjectDetailsPage({
               <p className="font-mono text-xs uppercase tracking-[0.2em] text-blue-800 dark:text-blue-800">
                 Features
               </p>
-              <h2 className="mt-3 text-4xl font-semibold">
-                What it does
-              </h2>
+              <h2 className="mt-3 text-4xl font-semibold">What it does</h2>
+              {youtubeVideoLink ? (
+                <iframe
+                  className="aspect-video my-2 w-[80%] mx-auto  rounded"
+                  src={youtubeVideoLink}
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                ></iframe>
+              ) : null}
               <ul className="mt-8 grid gap-4 sm:grid-cols-2">
-                {features.map(
-                  (feature: string, index: number) => (
-                    <li
-                      key={`${feature}-${index}`}
-                      className="border border-gray-200 p-5 text-gray-600 dark:border-zinc-800 dark:bg-zinc-900/40 dark:text-zinc-300"
-                    >
-                      {feature}
-                    </li>
-                  ),
-                )}
+                {features.map((feature: string, index: number) => (
+                  <li
+                    key={`${feature}-${index}`}
+                    className="border border-gray-200 p-5 text-gray-600 dark:border-zinc-800 dark:bg-zinc-900/40 dark:text-zinc-300"
+                  >
+                    {feature}
+                  </li>
+                ))}
               </ul>
             </section>
           )}
           {/* Challenges */}
           {challenges && (
             <section className="mt-20">
-              <h2 className="text-4xl font-semibold">
-                Challenges
-              </h2>
+              <h2 className="text-4xl font-semibold">Challenges</h2>
               <p className="mt-6 max-w-4xl whitespace-pre-line text-lg leading-8 text-gray-600 dark:text-zinc-400">
                 {challenges}
               </p>
@@ -475,9 +424,7 @@ export default async function ProjectDetailsPage({
           {/* Learnings */}
           {learnings && (
             <section className="mt-20">
-              <h2 className="text-4xl font-semibold">
-                Learnings
-              </h2>
+              <h2 className="text-4xl font-semibold">Learnings</h2>
               <p className="mt-6 max-w-4xl whitespace-pre-line text-lg leading-8 text-gray-600 dark:text-zinc-400">
                 {learnings}
               </p>
@@ -486,23 +433,17 @@ export default async function ProjectDetailsPage({
           {/* Screenshots */}
           {screenshots.length > 0 && (
             <section className="mt-20">
-              <h2 className="text-4xl font-semibold">
-                Screenshots
-              </h2>
+              <h2 className="text-4xl font-semibold">Screenshots</h2>
               <div className="mt-8 grid gap-6">
-                {screenshots.map(
-                  (screenshot: string, index: number) => (
-                    <img
-                      key={`${screenshot}-${index}`}
-                      src={screenshot}
-                      alt={`${projectName} screenshot ${
-                        index + 1
-                      }`}
-                      loading="lazy"
-                      className="w-full border border-gray-200 dark:border-zinc-800"
-                    />
-                  ),
-                )}
+                {screenshots.map((screenshot: string, index: number) => (
+                  <img
+                    key={`${screenshot}-${index}`}
+                    src={screenshot}
+                    alt={`${projectName} screenshot ${index + 1}`}
+                    loading="lazy"
+                    className="w-full border border-gray-200 dark:border-zinc-800"
+                  />
+                ))}
               </div>
             </section>
           )}

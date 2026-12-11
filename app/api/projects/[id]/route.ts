@@ -16,6 +16,7 @@ export async function PATCH(
     }
     const { id } = await params;
     const data = await req.json();
+    console.log("project details", data)
     const validateData = projectSchema.safeParse({ ...data });
     if (!validateData.success) {
       return new Response(JSON.stringify(validateData.error), { status: 400 });

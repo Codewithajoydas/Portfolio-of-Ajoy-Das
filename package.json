@@ -45,6 +45,8 @@
     "zod": "^4.6.5"
   },
   "devDependencies": {
+    "@semantic-release/changelog": "^7.0.0",
+    "@semantic-release/git": "^11.0.1",
     "@tailwindcss/postcss": "^4",
     "@types/jsonwebtoken": "^9.0.10",
     "@types/node": "^20",
@@ -53,6 +55,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.3.6",
     "schema-dts": "^2.1.0",
+    "semantic-release": "^25.0.9",
     "tailwindcss": "^4",
     "tsx": "^4.23.15",
     "typescript": "^5"

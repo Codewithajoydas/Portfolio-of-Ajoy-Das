@@ -108,6 +108,7 @@ export default function ProjectPage() {
       learnings: "",
       seoTitle: "",
       seoDescription: "",
+      youtubeVideoLink:""
     },
   });
   // eslint-disable-next-line react-hooks/incompatible-library
@@ -226,6 +227,7 @@ export default function ProjectPage() {
       banner: project.banner ?? "",
       screenshots: project.screenshots ?? [],
       techStack: project.techStack ?? [],
+      youtubeVideoLink: project.youtubeVideoLink ?? "",
       category: project.category ?? "nextjs",
       status: project.status ?? "development",
       year: project.year ?? new Date().getFullYear(),
@@ -354,6 +356,7 @@ export default function ProjectPage() {
         "githubUrl",
         "liveUrl",
         "documentationUrl",
+        "youtubeVideoLink",
         "thumbnail",
         "banner",
         "screenshots",
@@ -368,6 +371,7 @@ export default function ProjectPage() {
         "learnings",
         "seoTitle",
         "seoDescription",
+        "youtubeVideoLink"
       ];
       const currentValues = getValues();
       const importedValues = Object.fromEntries(
@@ -721,6 +725,25 @@ export default function ProjectPage() {
                   )}
                 </Field>
                 <Field>
+                  <FieldLabel htmlFor="youtubeVideoLink">
+                    Youtube Video URL
+                  </FieldLabel>
+                  <Input
+                    id="youtubeVideoLink"
+                    type="url"
+                    placeholder="https://www.youtube.com/watch?v=xyz"
+                    {...register("youtubeVideoLink")}
+                  />
+                  <FieldDescription>
+                    Leave empty if the project does not have a Youtube video
+                  </FieldDescription>
+                  {errors.youtubeVideoLink && (
+                    <FieldDescription className="text-red-500">
+                      {errors.youtubeVideoLink.message}
+                    </FieldDescription>
+                  )}
+                </Field>
+                <Field>
                   <FieldLabel htmlFor="documentation-url">
                     Documentation URL
                   </FieldLabel>
@@ -789,7 +812,7 @@ export default function ProjectPage() {
                     placeholder={`https://example.com/screenshot-1.png
 https://example.com/screenshot-2.png
 https://example.com/screenshot-3.png`}
-                    rows={5}
+                    aria-multiline="true"
                     value={screenshots.join("\n")}
                     onChange={(event) => {
                       const values = event.target.value
