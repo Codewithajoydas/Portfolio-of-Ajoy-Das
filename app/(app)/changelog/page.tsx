@@ -1,3 +1,4 @@
+
 import PageTransition from "@/components/page-transition";
 import Footer from "@/components/Footer";
 import { Separator } from "@/components/ui/separator";
@@ -6,13 +7,18 @@ import path from "path";
 import React from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import { Pacifico } from "next/font/google";
 
-function slugify(text: string): string {
+function cleanHeadingText(text: string): string {
     return text
-        .toLowerCase()
         .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
         .replace(/[`*_~]/g, "")
+        .replace(/\s+/g, " ")
+        .trim();
+}
+
+function slugify(text: string): string {
+    return cleanHeadingText(text)
+        .toLowerCase()
         .replace(/[^a-z0-9]+/g, "-")
         .replace(/(^-|-$)+/g, "");
 }
@@ -20,7 +26,10 @@ function slugify(text: string): string {
 function extractText(children: React.ReactNode): string {
     return React.Children.toArray(children)
         .map((child) => {
-            if (typeof child === "string" || typeof child === "number") {
+            if (
+                typeof child === "string" ||
+                typeof child === "number"
+            ) {
                 return String(child);
             }
 
@@ -40,43 +49,48 @@ function extractText(children: React.ReactNode): string {
 }
 
 function getHeadings(markdown: string) {
-    const headingRegex = /^(#{2,3})\s+(.+)$/gm;
+    const headingRegex = /^(#{1,3})\s+(.+?)\s*#*\s*$/gm;
 
     const headings: {
         level: number;
         text: string;
         id: string;
+        version?: string;
     }[] = [];
 
     const seenIds = new Map<string, number>();
     let match;
 
     while ((match = headingRegex.exec(markdown)) !== null) {
+        const level = match[1].length;
         const rawText = match[2].trim();
+        const cleanText = cleanHeadingText(rawText);
 
-        const cleanText = rawText
-            .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
-            .replace(/[`*_~]/g, "");
-
-        const baseId = slugify(rawText);
+        const baseId = slugify(cleanText);
         const count = seenIds.get(baseId) ?? 0;
 
         seenIds.set(baseId, count + 1);
 
+        const versionMatch =
+            level <= 2
+                ? cleanText.match(
+                      /^v?(\d+\.\d+\.\d+)(?!\d)/i,
+                  )
+                : null;
+
         headings.push({
-            level: match[1].length,
+            level,
             text: cleanText,
             id: count === 0 ? baseId : `${baseId}-${count}`,
+            version: versionMatch
+                ? `v${versionMatch[1]}`
+                : undefined,
         });
     }
 
     return headings;
 }
-const pacifico = Pacifico({
-  variable: "--font-pacifico",
-  subsets: ["latin"],
-  weight: "400",
-});
+
 export default function ChangelogPage() {
     const filePath = path.join(process.cwd(), "CHANGELOG.md");
 
@@ -86,25 +100,9 @@ export default function ChangelogPage() {
 
     const headings = getHeadings(changeLog);
 
-    const latestVersion = headings
-        .filter((heading) => heading.level === 2)
-        .map((heading) => {
-            const match = heading.text.match(/\d+\.\d+\.\d+/);
-            return match?.[0];
-        })
-        .filter((version): version is string => Boolean(version))
-        .sort((a, b) => {
-            const aParts = a.split(".").map(Number);
-            const bParts = b.split(".").map(Number);
-
-            for (let i = 0; i < 3; i++) {
-                if (aParts[i] !== bParts[i]) {
-                    return bParts[i] - aParts[i];
-                }
-            }
-
-            return 0;
-        })[0];
+    const versions = headings.filter(
+        (heading) => heading.version,
+    );
 
     const renderSeenIds = new Map<string, number>();
 
@@ -114,123 +112,59 @@ export default function ChangelogPage() {
 
         renderSeenIds.set(baseId, count + 1);
 
-        return count === 0 ? baseId : `${baseId}-${count}`;
+        return count === 0
+            ? baseId
+            : `${baseId}-${count}`;
     };
 
     return (
         <PageTransition>
             <main className="min-h-screen bg-white text-gray-900 transition-colors duration-300 dark:bg-zinc-950 dark:text-zinc-100">
-                <article>
-                    {/* Hero Section */}
-                    <header className="border-b border-gray-200 bg-gradient-to-br from-blue-50 via-white to-white px-6 py-16 transition-colors duration-300 dark:border-zinc-800 dark:from-blue-950 dark:via-zinc-950 dark:to-zinc-950 sm:px-10 lg:px-16 lg:py-24">
-                        <div className="mx-auto max-w-4xl">
-                            <div className="flex flex-wrap items-center gap-4 text-xs font-medium uppercase tracking-[0.15em] ">
-                                <span>Release Notes</span>
+                <section className="px-6 py-12 sm:px-10 lg:px-16 lg:py-16">
+                    <div className="mx-auto grid max-w-6xl grid-cols-1 gap-12 lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-16">
 
-                                {latestVersion && (
-                                    <>
-                                        <span className="text-gray-400 dark:text-zinc-600">
-                                            /
-                                        </span>
+                        {versions.length > 0 && (
+                            <aside className="lg:sticky lg:top-24 lg:h-fit">
+                                <p className="mb-5 text-xs font-semibold uppercase tracking-[0.15em] text-blue-800 dark:text-blue-400">
+                                    Versions
+                                </p>
 
-                                        <span>
-                                            Latest:{" "}
-                                            {latestVersion.split(" ")[0]}
-                                        </span>
-                                    </>
-                                )}
-                            </div>
-
-                            <h1
-                                className={`mt-6 text-5xl font-semibold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl ${pacifico.className} text-blue-800 dark:text-blue-400`}
-                            >
-                                Changelog
-                            </h1>
-
-                            <p className="mt-8 max-w-3xl text-xl leading-8 text-gray-600 dark:text-zinc-400">
-                                Every new feature, design refinement, and bug
-                                fix shipped to my portfolio, automatically
-                                documented through version history.
-                            </p>
-
-                            {headings.length > 0 && (
-                                <div className="mt-8 flex flex-wrap items-center gap-4 text-sm text-gray-500 dark:text-zinc-400">
-                                    <span>
-                                        {
-                                            headings.filter(
-                                                (heading) =>
-                                                    heading.level === 2,
-                                            ).length
-                                        }{" "}
-                                        releases
-                                    </span>
-
-                                    <span className="text-gray-300 dark:text-zinc-700">
-                                        ·
-                                    </span>
-
-                                    <span>{headings.length} sections</span>
-                                </div>
-                            )}
-                        </div>
-                    </header>
-
-                    {/* Changelog Content */}
-                    <section className="px-6 py-16 sm:px-10 lg:px-16">
-                        <div className="mx-auto max-w-4xl">
-                            {/* Table of Contents */}
-                            {headings.length > 0 && (
-                                <aside className="mb-16 border border-gray-200 p-6 dark:border-zinc-800">
-                                    <p className="mb-5 text-xs font-semibold uppercase tracking-[0.15em] text-blue-800 dark:text-blue-400">
-                                        On this page
-                                    </p>
-
-                                    <nav aria-label="Table of contents">
-                                        <ul className="space-y-3">
-                                            {headings.map((heading) => (
-                                                <li
-                                                    key={heading.id}
-                                                    className={
-                                                        heading.level === 3
-                                                            ? "pl-5"
-                                                            : ""
-                                                    }
+                                <nav aria-label="Changelog versions">
+                                    <ul className="space-y-3 border-l border-gray-200 dark:border-zinc-800">
+                                        {versions.map((version) => (
+                                            <li key={version.id}>
+                                                <a
+                                                    href={`#${version.id}`}
+                                                    className="block border-l-2 border-transparent py-1 pl-4 text-sm font-medium text-gray-500 transition-colors hover:border-blue-800 hover:text-blue-800 dark:text-zinc-400 dark:hover:border-blue-400 dark:hover:text-blue-400"
                                                 >
-                                                    <a
-                                                        href={`#${heading.id}`}
-                                                        title={heading.text}
-                                                        className={`block text-sm transition-colors hover:text-blue-800 dark:hover:text-blue-400 ${
-                                                            heading.level === 2
-                                                                ? "font-semibold text-gray-900 dark:text-zinc-100"
-                                                                : "text-gray-500 dark:text-zinc-400"
-                                                        }`}
-                                                    >
-                                                        {heading.level ===
-                                                            3 && (
-                                                            <span className="mr-2 text-gray-400 dark:text-zinc-600">
-                                                                —
-                                                            </span>
-                                                        )}
+                                                    {version.version}
+                                                </a>
+                                            </li>
+                                        ))}
+                                    </ul>
+                                </nav>
+                            </aside>
+                        )}
 
-                                                        {heading.text}
-                                                    </a>
-                                                </li>
-                                            ))}
-                                        </ul>
-                                    </nav>
-                                </aside>
-                            )}
-
-                            {/* Markdown */}
+                        <article className="min-w-0">
                             <div className="prose prose-lg max-w-none dark:prose-invert">
                                 <ReactMarkdown
                                     remarkPlugins={[remarkGfm]}
                                     components={{
-                                        h1: ({ children }) => (
-                                            <h2 className="mb-6 mt-12 text-4xl font-semibold tracking-tight text-gray-900 dark:text-zinc-100">
-                                                {children}
-                                            </h2>
-                                        ),
+                                        h1: ({ children }) => {
+                                            const id = getUniqueRenderId(
+                                                extractText(children),
+                                            );
+
+                                            return (
+                                                <h2
+                                                    id={id}
+                                                    className="mb-6 mt-12 scroll-mt-24 text-4xl font-semibold tracking-tight text-gray-900 first:mt-0 dark:text-zinc-100"
+                                                >
+                                                    {children}
+                                                </h2>
+                                            );
+                                        },
 
                                         h2: ({ children }) => {
                                             const id = getUniqueRenderId(
@@ -311,9 +245,7 @@ export default function ChangelogPage() {
 
                                         code: ({ children, className }) => {
                                             const isBlock =
-                                                className?.includes(
-                                                    "language-",
-                                                );
+                                                className?.includes("language-");
 
                                             if (!isBlock) {
                                                 return (
@@ -346,7 +278,6 @@ export default function ChangelogPage() {
 
                                             return (
                                                 <div className="my-8">
-                                                    {/* eslint-disable-next-line @next/next/no-img-element */}
                                                     <img
                                                         src={src}
                                                         alt={alt || ""}
@@ -391,9 +322,9 @@ export default function ChangelogPage() {
                                     {changeLog}
                                 </ReactMarkdown>
                             </div>
-                        </div>
-                    </section>
-                </article>
+                        </article>
+                    </div>
+                </section>
 
                 <Footer />
             </main>
