@@ -1,0 +1,9 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { min-height: 100vh; display: grid; place-items: center; padding: 20px; background: #f7f7f5; color: #111; font-family: system-ui, sans-serif; }
+.box { width: 100%; max-width: 420px; background: #ffffff; border: 1px solid rgba(0,0,0,0.12); padding: 26px; }
+h1 { font-size: 1.35rem; margin-bottom: 14px; font-weight: 700; }
+input, textarea { width: 100%; padding: 10px 12px; margin-bottom: 10px; border: 1px solid rgba(0,0,0,0.12); background: transparent; color: #111; font-family: inherit; font-size: 0.95rem; }
+.btns { display: flex; gap: 8px; }
+button { padding: 10px 16px; border: 1px solid #111; background: #111; color: #ffffff; font-family: inherit; font-weight: 600; cursor: pointer; }
+button.alt { background: transparent; color: #111; }
+#swatch { height: 140px; background: #2a9d8f; margin-bottom: 14px; border: 1px solid #0002; } #hex { font-size: 1.5rem; font-weight: 700; text-align: center; margin-bottom: 14px; font-family: monospace; }

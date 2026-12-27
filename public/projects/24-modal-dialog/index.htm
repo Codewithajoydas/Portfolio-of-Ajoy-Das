@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Modal Dialog | JavaScript Lab by Ajoy Das</title>
+  <meta name="description" content="Accessible modal popup with backdrop click and Escape key close.">
+  <meta name="keywords" content="modal, dialog, ui component">
+  <meta name="author" content="Ajoy Das">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#1e40af">
+  <link rel="canonical" href="https://codewithajoydas.in/projects/24-modal-dialog/index.htm">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Accessible Modal Dialog | JavaScript Lab">
+  <meta property="og:description" content="Accessible modal popup with backdrop click and Escape key close.">
+  <meta property="og:url" content="https://codewithajoydas.in/projects/24-modal-dialog/index.htm">
+  <meta property="og:site_name" content="Codewithajoydas">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Accessible Modal Dialog | JavaScript Lab">
+  <meta name="twitter:description" content="Accessible modal popup with backdrop click and Escape key close.">
+  <meta name="twitter:creator" content="@codewithajoydas">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app"><h1>Modal Dialog</h1><p class="sub">Keyboard-accessible dialog with Escape key &amp; backdrop close.</p><button id="open">Open Dialog</button></main>
+  <div id="overlay" hidden><div class="app" role="dialog" aria-modal="true" aria-labelledby="mt"><h1 id="mt">Confirm Action</h1><p class="sub">Press Escape or click outside to dismiss this modal.</p><div class="row"><button id="ok">Confirm</button><button id="close" class="alt">Cancel</button></div></div></div>
+  <script src="script.js"></script>
+</body>
+</html>

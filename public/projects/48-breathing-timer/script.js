@@ -1,0 +1,1 @@
+const c=document.getElementById("c"),p=document.getElementById("p");let iv=null,inh=true;document.getElementById("s").addEventListener("click",()=>{clearInterval(iv);const step=()=>{p.textContent=inh?"Breathe In (4s)":"Breathe Out (4s)";c.style.transform=inh?"scale(1.4)":"scale(1)";inh=!inh;};step();iv=setInterval(step,4000);});

@@ -1,0 +1,11 @@
+const inp = document.getElementById("inp");
+const out = document.getElementById("out");
+function compute() {
+  const v = inp.value;
+  if (!v.trim()) { out.textContent = "Please enter a value."; return; }
+  try { out.textContent = v.toLowerCase().trim().replace(/[^a-z0-9\s-]/g,'').replace(/\s+/g,'-'); }
+  catch (err) { out.textContent = "Invalid input."; }
+}
+document.getElementById("run").addEventListener("click", compute);
+inp.addEventListener("keydown", (e) => { if (e.key === "Enter") compute(); });
+document.getElementById("clr").addEventListener("click", () => { inp.value = ""; out.textContent = "Result will appear here."; });

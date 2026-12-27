@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Number Guessing Game | JavaScript Lab by Ajoy Das</title>
+  <meta name="description" content="Guess the secret number between 1 and 100 with instant higher/lower feedback.">
+  <meta name="keywords" content="number guessing game, javascript game, logic game">
+  <meta name="author" content="Ajoy Das">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#1e40af">
+  <link rel="canonical" href="https://codewithajoydas.in/projects/15-number-guessing-game/index.htm">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Number Guessing Game | JavaScript Lab">
+  <meta property="og:description" content="Guess the secret number between 1 and 100 with instant higher/lower feedback.">
+  <meta property="og:url" content="https://codewithajoydas.in/projects/15-number-guessing-game/index.htm">
+  <meta property="og:site_name" content="Codewithajoydas">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Number Guessing Game | JavaScript Lab">
+  <meta name="twitter:description" content="Guess the secret number between 1 and 100 with instant higher/lower feedback.">
+  <meta name="twitter:creator" content="@codewithajoydas">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="box">
+    <h1>Guess the Number</h1>
+    <p class="sub">Pick a number from 1 to 100.</p>
+    <form id="form">
+      <input id="guess" type="number" min="1" max="100" required placeholder="Your guess">
+      <button type="submit">Check</button>
+    </form>
+    <p id="feedback" aria-live="polite">Waiting for your first guess...</p>
+    <button id="new-game" type="button" class="alt">New Game</button>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

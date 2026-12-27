@@ -111,6 +111,44 @@ Returns a list of projects for the front end or admin flows.
 
 Returns a list of articles for the front end or admin flows.
 
+### GET /api/music
+
+Returns uploaded song metadata in newest-first order for the public music
+player. The response includes each track's Cloudinary `audioUrl` and optional
+`coverImageUrl`; existing bundled songs continue to load from `/musics.json`.
+
+### POST /api/music/upload
+
+Uploads an audio track to Cloudinary and saves its metadata in MongoDB. This
+endpoint requires the authenticated admin cookie and accepts `multipart/form-data`.
+
+Required fields:
+
+- `title`
+- `album`
+- `language`
+- `genre`
+- `audio` (MP3, M4A, MP4, WAV, OGG, FLAC, AAC, or WebM; up to 100 MB)
+
+Optional fields:
+
+- `romanizedTitle`
+- `tempoBpm` (integer from 1 to 300)
+- `moods` (comma-separated)
+- `theme`
+- `coverImage` (JPG, PNG, or WebP; up to 10 MB)
+
+The admin music page also supports importing one JSON song object, a JSON array,
+or `{ "songs": [...] }`. Each record must identify its selected audio file with
+`audioFile` or `audio_file.filename`; optional cover files can be referenced by
+`coverImageFile` or `thumbnail.filename`. The page matches these names against
+the selected files and sends each track through this endpoint individually.
+
+Audio is stored in Cloudinary as a video resource (Cloudinary's audio delivery
+resource type); cover art is stored as an image. The API returns `401` when
+unauthenticated, `400` for invalid fields or file types, `413` when a file
+exceeds its limit, and `503` when Cloudinary credentials are not configured.
+
 ## 6. Error Handling
 
 API routes should generally:

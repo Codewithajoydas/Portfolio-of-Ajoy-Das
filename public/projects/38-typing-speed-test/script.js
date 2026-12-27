@@ -1,0 +1,1 @@
+const target=document.getElementById("p").textContent;let st=null;document.getElementById("in").addEventListener("input",e=>{if(!st)st=Date.now();if(e.target.value===target){const mins=(Date.now()-st)/60000;document.getElementById("res").textContent=`Finished! ${Math.round(target.split(" ").length/mins)} WPM`;}});

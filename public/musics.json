@@ -1,0 +1,567 @@
+[
+  {
+    "id": 1,
+    "title": "Uth Khada Ho",
+    "romanized_title": "Uth Khada Ho",
+    "album": "Manzilon Ka Raasta",
+    "language": "Hindi",
+    "genre": "Modern Hindi Pop-Rock / Alternative Rock",
+    "tempo_bpm": 115,
+    "duration_seconds": 167,
+    "duration_formatted": "2:47",
+    "mood": ["Uplifting", "Resilient", "Determined", "Triumphant"],
+    "theme": "Rising above exhaustion and dark nights, trusting your inner drive, and pushing forward toward your goals.",
+    "vocals": {
+      "lead": "Chest-voice dominant male lead with a gritty, passionate delivery and Indian accent",
+      "backing": "Double-tracked chorus harmonies and soaring backing vocals"
+    },
+    "instrumentation": [
+      "Driving acoustic guitar",
+      "Distorted electric rhythm guitars",
+      "Expressive electric guitar solo",
+      "Clean delay-soaked electric guitar arpeggios",
+      "Punchy drum kit",
+      "Warm driving bass guitar",
+      "Atmospheric synth pads",
+      "Subtle orchestral strings"
+    ],
+    "structure": [
+      {
+        "section": "Intro",
+        "start_seconds": 0,
+        "type": "Instrumental"
+      },
+      {
+        "section": "Verse 1",
+        "start_seconds": 16.7,
+        "type": "Vocal"
+      },
+      {
+        "section": "Chorus 1",
+        "start_seconds": 33.4,
+        "type": "Vocal"
+      },
+      {
+        "section": "Verse 2",
+        "start_seconds": 50.1,
+        "type": "Vocal"
+      },
+      {
+        "section": "Chorus 2",
+        "start_seconds": 66.8,
+        "type": "Vocal"
+      },
+      {
+        "section": "Guitar Solo",
+        "start_seconds": 83.5,
+        "type": "Instrumental"
+      },
+      {
+        "section": "Bridge",
+        "start_seconds": 100.2,
+        "type": "Vocal"
+      },
+      {
+        "section": "Chorus 3",
+        "start_seconds": 116.9,
+        "type": "Vocal"
+      },
+      {
+        "section": "Double Chorus",
+        "start_seconds": 133.6,
+        "type": "Vocal"
+      },
+      {
+        "section": "Outro",
+        "start_seconds": 150.3,
+        "type": "Vocal"
+      }
+    ],
+    "lyrics": {
+      "verse_1": [
+        "Andheri raaton se jo hum lade hain",
+        "Naye ek savere ke aage khade hain",
+        "Zameer ye mera mujhe bolta hai",
+        "Tu jeetega tera hi man bolta hai"
+      ],
+      "chorus": [
+        "Uth khada ho chal padha tu",
+        "Manzilon se badh badha tu",
+        "Josh tera aag jaisa",
+        "Kyun darta hai khwaab jaisa"
+      ],
+      "verse_2": [
+        "Thakan jo ruki hai use chhod peeche",
+        "Naye raste hain tere paas neeche",
+        "Zamana jo bole use bhool ja tu",
+        "Faqat apni hi dhun mein chalte ja tu"
+      ],
+      "bridge": [
+        "Har mushkil se hum lade hain",
+        "Haar ke bhi hum khade hain",
+        "Aankhon mein hai ek angaara",
+        "Ab na rukega ye dhara"
+      ],
+      "outro": [
+        "Chal padha tu",
+        "Bas badhta ja",
+        "Chal padha tu",
+        "Jeet jayega"
+      ]
+    },
+    "thumbnail": {
+      "filename": "watermarked_img_4985339217608760105.png",
+      "aspect_ratio": "1:1",
+      "size_label": "4x4 square",
+      "resolution_px": "1024x1024",
+      "format": "PNG"
+    },
+    "audio_file": {
+      "filename": "uth_khada_ho.mp4",
+      "format": "MP4"
+    }
+  },
+  {
+    "id": 2,
+    "title": "Ziddi Hai Dil",
+    "romanized_title": "Ziddi Hai Dil",
+    "album": "Hauslon Ka Safar",
+    "language": "Hindi",
+    "genre": "Modern Hindi Pop / Alternative Rock",
+    "tempo_bpm": 115,
+    "duration_seconds": 150.3,
+    "duration_formatted": "2:30",
+    "mood": ["Determined", "Fiery", "Intense", "Empowering"],
+    "theme": "Breaking free from fear, refusing to stop or bow down, and turning every setback into fuel for victory.",
+    "vocals": {
+      "lead": "Mid-range male vocalist in Standard Hindi (Khadi Boli) with a gritty, determined texture",
+      "backing": "Double-tracked chorus harmonies"
+    },
+    "instrumentation": [
+      "Clean delayed electric guitar arpeggios",
+      "Acoustic guitar strumming",
+      "Heavily distorted electric guitars",
+      "Expressive electric guitar solo",
+      "Driving double-kick drums and crisp snare",
+      "Punchy overdriven bass guitar",
+      "Ambient and soaring synth pads"
+    ],
+    "structure": [
+      {
+        "section": "Intro",
+        "start_seconds": 0,
+        "type": "Instrumental"
+      },
+      {
+        "section": "Verse 1",
+        "start_seconds": 8.3,
+        "type": "Vocal"
+      },
+      {
+        "section": "Chorus 1",
+        "start_seconds": 41.7,
+        "type": "Vocal"
+      },
+      {
+        "section": "Verse 2",
+        "start_seconds": 66.8,
+        "type": "Vocal"
+      },
+      {
+        "section": "Chorus 2",
+        "start_seconds": 100.2,
+        "type": "Vocal"
+      },
+      {
+        "section": "Guitar Solo",
+        "start_seconds": 125.2,
+        "type": "Instrumental"
+      },
+      {
+        "section": "Outro",
+        "start_seconds": 141.9,
+        "type": "Vocal"
+      }
+    ],
+    "lyrics": {
+      "verse_1": [
+        "Andheri raahon pe kadam badhate hue",
+        "Khamosh lamhon mein khud se ladte hue",
+        "Har ek zakhm ko hausla banayenge",
+        "Soye huye khwaabon ko phir jagayenge",
+        "Rukna nahi hai ab toh chalna hi hai",
+        "Gir ke dobara hamein sambhalna hi hai",
+        "Ziddi hai dil aur junoon hai bhara",
+        "Jeetenge ek din ye hausla khada"
+      ],
+      "chorus": [
+        "Ab rukna nahi hai hargiz ab thaamna nahi hai",
+        "Ab jhukna nahi hai hargiz ab haarna nahi hai",
+        "Udaan apni aisi hogi dekhega zamana",
+        "Hai manzil hamari wahi bas hume hai paana",
+        "Ab rukna nahi hai hargiz ab thaamna nahi hai",
+        "Ab jhukna nahi hai hargiz ab haarna nahi hai"
+      ],
+      "verse_2": [
+        "Zanjeerein darr ki hum khud hi todenge",
+        "Kismat ki dharon ko mod ke chhodenge",
+        "Andheron ki kya aukaat hai bhala",
+        "Jab khud hi jal raha hai ye dil ka diya",
+        "Har mushkil ka hal hum nikaal lenge",
+        "Toote huye haseen khwaab sambhaal lenge",
+        "Aankhon mein hai ek nayi subah ka samaa",
+        "Kadmon mein hoga ye sara jahaan"
+      ],
+      "outro": [
+        "(Ab chalna hi hai) bas chalna hi hai",
+        "Aakhri saans tak ladna hi hai",
+        "Har mushkil se aage badhna hi hai",
+        "Hauslon ka yeh parcham lehraana hi hai"
+      ]
+    },
+    "thumbnail": {
+      "filename": "watermarked_img_4323369538178038419.png",
+      "aspect_ratio": "1:1",
+      "size_label": "4x4 square",
+      "resolution_px": "1024x1024",
+      "format": "PNG"
+    },
+    "audio_file": {
+      "filename": "ziddi_hai_dil.mp4",
+      "format": "MP4"
+    }
+  },
+  {
+    "id": 3,
+    "title": "স্মৃতির খেয়া",
+    "romanized_title": "Smritir Kheya",
+    "album": "মেঘলা দিনের চিঠি (Meghla Diner Chithi)",
+    "language": "Bangla (Bengali)",
+    "genre": "Modern Bangla Folk-Fusion / Ambient Indie",
+    "tempo_bpm": 90,
+    "duration_seconds": 180,
+    "duration_formatted": "3:00",
+    "mood": ["Nostalgic", "Warm", "Serene", "Bittersweet", "Contemplative"],
+    "theme": "Watching rain fall by the window, drifting through cherished memories, longing, and finding quiet hope beneath cloudy skies.",
+    "vocals": {
+      "lead": "Smooth, emotive gender-neutral lead vocal in standard Bengali with microtonal folk inflections",
+      "backing": "Ethereal, breathy backing vocal harmonies"
+    },
+    "instrumentation": [
+      "Expressive bansuri (bamboo flute)",
+      "Finger-picked acoustic guitar",
+      "Electric piano",
+      "Delay-soaked electric guitar lines",
+      "Frame drums and shakers",
+      "Subtle bass line",
+      "Atmospheric synth textures"
+    ],
+    "structure": [
+      {
+        "section": "Intro",
+        "start_seconds": 0,
+        "type": "Instrumental"
+      },
+      {
+        "section": "Verse 1",
+        "start_seconds": 12,
+        "type": "Vocal"
+      },
+      {
+        "section": "Chorus 1",
+        "start_seconds": 44,
+        "type": "Vocal"
+      },
+      {
+        "section": "Verse 2",
+        "start_seconds": 68,
+        "type": "Vocal"
+      },
+      {
+        "section": "Chorus 2",
+        "start_seconds": 100,
+        "type": "Vocal"
+      },
+      {
+        "section": "Bansuri Solo",
+        "start_seconds": 124,
+        "type": "Instrumental"
+      },
+      {
+        "section": "Final Chorus",
+        "start_seconds": 140,
+        "type": "Vocal"
+      },
+      {
+        "section": "Outro",
+        "start_seconds": 164,
+        "type": "Vocal"
+      }
+    ],
+    "lyrics": {
+      "verse_1": [
+        "ঝরে বৃষ্টি অঝোর ধারায় জানালার এই পাশে",
+        "পুরনো সব স্মৃতির ছবি মনের মাঝে ভাসে",
+        "শহরের এই ব্যস্ত পথে আলোছায়ার খেলা",
+        "ফেলে আসা দিনগুলি আজ করছে অবহেলা",
+        "কতো কথা কতো গান এই মনে জমা হয়",
+        "সময়ের এই স্রোতে দেখি সবই শুধু ক্ষয়",
+        "তবু কেন মন আমার বারেবারে ফিরে যায়",
+        "হারিয়ে যাওয়া সেই সুরেরই মায়াবী ছায়ায়"
+      ],
+      "chorus": [
+        "মেঘের কোলে রোদ হাসে",
+        "মন যে শুধুই তোমায় ভালোবাসে",
+        "ঝরে বৃষ্টি অঝোর ধারায়",
+        "স্মৃতির খেয়া কোথায় হারায়",
+        "মেঘের কোলে রোদ হাসে",
+        "মন যে শুধুই তোমায় ভালোবাসে"
+      ],
+      "verse_2": [
+        "পাখিরা সব নীড়ে ফেরে সন্ধ্যারই ওই আলোয়",
+        "মনটা আমার মেতে ওঠে কোনো এক মায়ায় ভালোয়",
+        "ধুলো জমা বইয়ের পাতায় পুরানো সেই চিঠি",
+        "মনে করিয়ে দেয় আমাদের কতো মধুর মিটিমিটি",
+        "আজও আমি বসে আছি সেই পুরোনো ঠিকানায়",
+        "অপেক্ষার এই প্রহরগুলি কেটে যে শুধু যায়",
+        "তুমিও কি ভাবো আমায় মেঘলা এই দিনে",
+        "নাকি আমি হারিয়ে গেছি অচিন কোনো চিনে"
+      ],
+      "outro": ["স্মৃতিগুলো থাক মনের মাঝে শান্তিতে..."]
+    },
+    "thumbnail": {
+      "filename": "watermarked_img_16722951273978622866.png",
+      "aspect_ratio": "1:1",
+      "size_label": "4x4 square",
+      "resolution_px": "1024x1024",
+      "format": "PNG"
+    },
+    "audio_file": {
+      "filename": "_.mp4",
+      "format": "MP4"
+    }
+  },
+  {
+    "id": 4,
+    "title": "নদীর পাড়ে একা",
+    "romanized_title": "Nodir Paare Eka",
+    "album": "মেঘলা দিনের ডায়েরি (Meghla Diner Diary)",
+    "language": "Bangla (Bengali)",
+    "genre": "Bangla Folk-Fusion",
+    "tempo_bpm": 95,
+    "duration_seconds": 161.7,
+    "duration_formatted": "2:42",
+    "mood": ["Reflective", "Nostalgic", "Melancholic", "Atmospheric"],
+    "theme": "Standing alone by the riverbank after a storm, drifting through memories, lost letters, and unspoken longing carried on the evening breeze.",
+    "vocals": {
+      "lead": "Warm, breathy mid-range male vocalist in standard Bangla with gentle vibrato",
+      "backing": "Doubled chorus vocal layers with lush hall reverb"
+    },
+    "instrumentation": [
+      "Traditional dotara (with solo showcase)",
+      "Fingerpicked and strummed acoustic guitar",
+      "Crisp organic percussion with rimshots",
+      "Deep sub-bass",
+      "Expansive synth pads"
+    ],
+    "structure": [
+      {
+        "section": "Intro",
+        "start_seconds": 0,
+        "type": "Instrumental"
+      },
+      {
+        "section": "Verse 1",
+        "start_seconds": 10.1,
+        "type": "Vocal"
+      },
+      {
+        "section": "Chorus 1",
+        "start_seconds": 30.3,
+        "type": "Vocal"
+      },
+      {
+        "section": "Verse 2",
+        "start_seconds": 50.5,
+        "type": "Vocal"
+      },
+      {
+        "section": "Chorus 2",
+        "start_seconds": 70.7,
+        "type": "Vocal"
+      },
+      {
+        "section": "Dotara Solo",
+        "start_seconds": 91,
+        "type": "Instrumental"
+      },
+      {
+        "section": "Extended Chorus",
+        "start_seconds": 111.2,
+        "type": "Vocal"
+      },
+      {
+        "section": "Outro",
+        "start_seconds": 151.6,
+        "type": "Instrumental"
+      }
+    ],
+    "lyrics": {
+      "verse_1": [
+        "Mon jhorer meghe dube thake keno sodo",
+        "Oi durer pakhigulo sore jae sob thikana",
+        "Batashe bheshe ashe shei purono smriti tora",
+        "Prithibi chere chole geche jorano kichu kotha"
+      ],
+      "chorus": [
+        "Sriti ronge mon rongalo",
+        "Megher buke hash bhashalo",
+        "Tui kothae aaj hariye gali",
+        "Nodi-tire shei ekaki chali",
+        "Sriti ronge mon rongalo",
+        "Megher buke hash bhashalo"
+      ],
+      "verse_2": [
+        "Shonshali khame bhora chilo oi ranga chiti",
+        "Niswashe bheshe ashe bhalobashar shei mitha gaan",
+        "Abeg keno kade chupi chupi ekaki ekhon",
+        "Asha bhalobasha sob harye geche oi jhore"
+      ]
+    },
+    "thumbnail": {
+      "filename": "watermarked_img_11989173754378887279.png",
+      "aspect_ratio": "1:1",
+      "size_label": "4x4 square",
+      "resolution_px": "1024x1024",
+      "format": "PNG"
+    },
+    "audio_file": {
+      "filename": "__.mp4",
+      "format": "MP4"
+    }
+  },
+  {
+    "id": 5,
+    "title": "Likhenge Hum Behtar Kal",
+    "romanized_title": "Likhenge Hum Behtar Kal",
+    "album": "Unstoppable Motion",
+    "brand": "CodeWithAjoyDas",
+    "tagline": "THINK BEYOND LIMITS. BUILD WHAT MATTERS.",
+    "language": "Hinglish (Hindi + English)",
+    "genre": "Indian Pop-Electronic Fusion",
+    "tempo_bpm": 125,
+    "duration_seconds": 176.6,
+    "duration_formatted": "2:57",
+    "mood": ["Upbeat", "Innovative", "Confident", "Motivational"],
+    "theme": "Turning code into real-world impact, learning from every error, breaking limitations, and building what matters together.",
+    "vocals": {
+      "lead": "Energetic, warm male tenor lead with clear Hinglish diction and spoken-word intro ad-libs",
+      "backing": "Anthemic chorus delivery"
+    },
+    "instrumentation": [
+      "Soaring melodic flute hook",
+      "Driving electronic drums",
+      "Side-chained synth bass",
+      "Shimmering synth plucks",
+      "Gated synth arpeggios",
+      "Supersaw leads",
+      "Atmospheric synth pads"
+    ],
+    "structure": [
+      {
+        "section": "Intro",
+        "start_seconds": 0,
+        "type": "Instrumental / Spoken Ad-libs"
+      },
+      {
+        "section": "Verse 1",
+        "start_seconds": 15.4,
+        "type": "Vocal"
+      },
+      {
+        "section": "Chorus 1",
+        "start_seconds": 38.4,
+        "type": "Vocal"
+      },
+      {
+        "section": "Verse 2",
+        "start_seconds": 61.4,
+        "type": "Vocal"
+      },
+      {
+        "section": "Chorus 2",
+        "start_seconds": 84.5,
+        "type": "Vocal"
+      },
+      {
+        "section": "Bridge",
+        "start_seconds": 107.5,
+        "type": "Vocal"
+      },
+      {
+        "section": "Final Chorus",
+        "start_seconds": 130.6,
+        "type": "Vocal"
+      },
+      {
+        "section": "Outro",
+        "start_seconds": 153.6,
+        "type": "Vocal"
+      }
+    ],
+    "lyrics": {
+      "intro": [
+        "(Yeah) listen up code breakers",
+        "This is for the visionaries",
+        "Are you ready to innovate",
+        "Let's go"
+      ],
+      "verse_1": [
+        "Screen pe chalte ye lines of code",
+        "Par zindagi me lana hai ek naya mode",
+        "Syntax seekha ab badalna hai logic",
+        "Create the future with pure digital magic",
+        "Har error me chhupa ek naya lesson hai",
+        "Build everything with unstoppable passion hai"
+      ],
+      "chorus": [
+        "Code with Ajoy Das har din har pal",
+        "Likhenge hum milkar ab behtar kal",
+        "Think beyond limits build what matters",
+        "Sare limitations hum milkar todenge ab"
+      ],
+      "verse_2": [
+        "Sirf likhna nahi hame scale karna hai",
+        "Har ek problem pe ab prevail karna hai",
+        "Impact banega toh duniya dekhegi",
+        "Har mushkil raah aasan ho jayegi",
+        "Pure world ko hum ab unite karenge",
+        "Apni creation se hum dhoom machayenge"
+      ],
+      "bridge": [
+        "Ye sirf programming nahi ek movement hai",
+        "Har ek line me naya ek improvement hai",
+        "Sapno ko sach karke dikhana hai hame",
+        "Naye raste naye mod dikhana hai hame"
+      ],
+      "outro": [
+        "Code with Ajoy Das (Yeah)",
+        "We are building what matters",
+        "Let's change the world one line at a time",
+        "(Peace out)"
+      ]
+    },
+    "thumbnail": {
+      "filename": "watermarked_img_3883709329788477753.png",
+      "aspect_ratio": "1:1",
+      "size_label": "4x4 square",
+      "resolution_px": "1024x1024",
+      "format": "PNG",
+      "brand_palette": ["#0A0A0A", "#171717", "#FAFAFA", "#A1A1AA", "#3B82F6"]
+    },
+    "audio_file": {
+      "filename": "likhenge_hum_behtar_kal.mp4",
+      "format": "MP4"
+    }
+  }
+]

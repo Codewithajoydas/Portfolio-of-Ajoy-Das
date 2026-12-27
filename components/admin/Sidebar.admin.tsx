@@ -6,6 +6,7 @@ import {
   LayoutDashboard,
   FolderKanban,
   FileText,
+  Music2,
   ExternalLink,
   Settings,
   LogOut,
@@ -33,6 +34,11 @@ const navigation = [
     name: "Articles",
     href: "/admin/articles",
     icon: FileText,
+  },
+  {
+    name: "Music",
+    href: "/admin/music",
+    icon: Music2,
   },
 ];
 

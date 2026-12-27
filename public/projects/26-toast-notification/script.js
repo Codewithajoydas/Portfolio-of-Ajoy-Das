@@ -1,0 +1,1 @@
+const stack=document.getElementById("stack");document.querySelectorAll("button[data-t]").forEach(b=>b.addEventListener("click",()=>{const d=document.createElement("div");d.className="toast";d.textContent=b.dataset.t;stack.appendChild(d);setTimeout(()=>d.remove(),2600);}));

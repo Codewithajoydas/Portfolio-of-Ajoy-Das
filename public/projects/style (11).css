@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rock Paper Scissors | JavaScript Lab by Ajoy Das</title>
+  <meta name="description" content="Play Rock Paper Scissors against the computer with a live scoreboard.">
+  <meta name="keywords" content="rock paper scissors, javascript game, browser game">
+  <meta name="author" content="Ajoy Das">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#1e40af">
+  <link rel="canonical" href="https://codewithajoydas.in/projects/16-rock-paper-scissors/index.htm">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rock Paper Scissors | JavaScript Lab">
+  <meta property="og:description" content="Play Rock Paper Scissors against the computer with a live scoreboard.">
+  <meta property="og:url" content="https://codewithajoydas.in/projects/16-rock-paper-scissors/index.htm">
+  <meta property="og:site_name" content="Codewithajoydas">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Rock Paper Scissors | JavaScript Lab">
+  <meta name="twitter:description" content="Play Rock Paper Scissors against the computer with a live scoreboard.">
+  <meta name="twitter:creator" content="@codewithajoydas">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="arena">
+    <h1>Rock · Paper · Scissors</h1>
+    <p id="score">You 0 — 0 CPU</p>
+    <div class="picks">
+      <button type="button" data-pick="Rock">Rock</button>
+      <button type="button" data-pick="Paper">Paper</button>
+      <button type="button" data-pick="Scissors">Scissors</button>
+    </div>
+    <p id="result" aria-live="polite">Choose your move.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+const dec=document.getElementById("dec"),bin=document.getElementById("bin");dec.addEventListener("input",()=>{const v=parseInt(dec.value,10);bin.value=isNaN(v)?"":v.toString(2);});bin.addEventListener("input",()=>{const v=parseInt(bin.value,2);dec.value=isNaN(v)?"":v;});

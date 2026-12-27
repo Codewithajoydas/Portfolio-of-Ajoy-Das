@@ -1,0 +1,1 @@
+const pw=document.getElementById("pw"),t=document.getElementById("t");t.addEventListener("click",()=>{const show=pw.type==="password";pw.type=show?"text":"password";t.textContent=show?"Hide":"Show";});

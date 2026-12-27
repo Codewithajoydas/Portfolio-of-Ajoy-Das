@@ -1,0 +1,1 @@
+const t=document.getElementById("t");document.getElementById("u").addEventListener("click",()=>t.value=t.value.toUpperCase());document.getElementById("l").addEventListener("click",()=>t.value=t.value.toLowerCase());document.getElementById("c").addEventListener("click",()=>t.value=t.value.toLowerCase().replace(/\b\w/g,ch=>ch.toUpperCase()));

@@ -1,0 +1,1 @@
+document.getElementById("b").addEventListener("click",async()=>{await navigator.clipboard?.writeText(document.getElementById("t").value);document.getElementById("m").textContent="Copied!";setTimeout(()=>document.getElementById("m").textContent="",1500);});

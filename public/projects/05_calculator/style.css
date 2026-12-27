@@ -1,0 +1,10 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { min-height: 100vh; display: grid; place-items: center; background: #dfe3e6; font-family: system-ui, sans-serif; }
+.calc { width: 290px; background: #2c2f33; padding: 16px; border-radius: 10px; box-shadow: 0 14px 28px rgba(0,0,0,0.28); }
+#screen { background: #eef2e6; color: #1b1f1a; font-family: "Courier New", monospace; font-size: 1.7rem; text-align: right; padding: 14px 12px; border-radius: 5px; margin-bottom: 12px; overflow-x: auto; }
+.keypad { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+button { padding: 14px 0; border: none; border-radius: 5px; font-size: 1.1rem; font-weight: 600; background: #43474c; color: #fff; cursor: pointer; }
+button:hover { background: #52575d; }
+button.op { background: #d97706; }
+button.op:hover { background: #b45309; }
+button.clear { background: #b91c1c; grid-column: span 4; }

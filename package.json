@@ -21,6 +21,7 @@
     "better-auth": "^1.7.6",
     "brcypt": "^1.0.1",
     "class-variance-authority": "^0.7.1",
+    "cloudinary": "^2.12.1",
     "cn": "^0.4.0",
     "groq-sdk": "^1.6.0",
     "jsonwebtoken": "^9.0.3",
