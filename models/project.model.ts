@@ -2,7 +2,7 @@ import mongoose, { Document, Schema } from "mongoose";
 export interface IProject extends Document {
   name: string;
   slug: string;
-  youtubeVideoLink: string;
+  youtubeVideoLink?: string;
   type:
     | "web-app"
     | "mobile-app"
@@ -63,7 +63,6 @@ const ProjectSchema = new Schema<IProject>(
     },
     youtubeVideoLink: {
       type: String,
-      required:true
     },
     type: {
       type: String,
