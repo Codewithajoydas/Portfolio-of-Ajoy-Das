@@ -1,3 +1,10 @@
+## [1.5.1](https://github.com/Codewithajoydas/Portfolio-of-Ajoy-Das/compare/v1.5.0...v1.5.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* make youtubeVideoLink optional in project model ([353e900](https://github.com/Codewithajoydas/Portfolio-of-Ajoy-Das/commit/353e9006b64c240662253b39a377855e8e8ace2b))
+
 # [1.4.0](https://github.com/Codewithajoydas/Portfolio-of-Ajoy-Das/compare/v1.3.0...v1.4.0) (2026-12-11)
 
 
